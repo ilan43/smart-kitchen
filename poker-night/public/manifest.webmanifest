@@ -1,0 +1,23 @@
+{
+  "name": "Poker Night · ערבי פוקר",
+  "short_name": "Poker Night",
+  "description": "ניהול פרטי של ערבי פוקר בין חברים: שחקנים, כניסות, רישומי תשלום והיסטוריה.",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./#game",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06120d",
+  "theme_color": "#06120d",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "משחק נוכחי", "url": "./#game" },
+    { "name": "היסטוריה", "url": "./#history" }
+  ]
+}

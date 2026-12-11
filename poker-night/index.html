@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Poker Night · ערבי פוקר</title>
+  <meta name="claude:search" content="A private Hebrew (RTL) web app for running poker nights among friends: track players, buy-ins, manual payment records and history. Dark emerald felt, charcoal and gold styling with a live table view, player cards, payment status colours, charts and a read-only viewer mode. Similar to a club ledger or a home-game tracker; demo with fictional data only." />
+  <meta name="description" content="ניהול פרטי של ערבי פוקר בין חברים: שחקנים, כניסות, רישומי תשלום והיסטוריה." />
+  <meta name="theme-color" content="#06120d" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Poker Night" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@500;700;900&display=swap" />
+  <style>
+    html,body{margin:0;background:#06120d;color:#f3efe6}
+    #boot{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(60% 50% at 50% 40%,#0f3a29,#06120d 70%);z-index:99}
+    #boot svg{width:72px;height:72px;animation:bspin 1.6s cubic-bezier(.6,0,.4,1) infinite}
+    #boot p{margin:14px 0 0;font:600 15px/1.4 Assistant,system-ui,sans-serif;color:#c8b98f;text-align:center}
+    @keyframes bspin{to{transform:rotate(360deg)}}
+    @media (prefers-reduced-motion:reduce){#boot svg{animation:none}}
+  </style>
+</head>
+<body>
+  <div id="boot" role="status" aria-label="טוען">
+    <div>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#0d1110"/><circle cx="32" cy="32" r="30" fill="none" stroke="#e2c27a" stroke-width="5" stroke-dasharray="9.4 14.16"/><circle cx="32" cy="32" r="22.5" fill="#12573c" stroke="#e2c27a" stroke-width="1.2"/></svg>
+      <p>מסדרים את השולחן…</p>
+    </div>
+  </div>
+  <div id="app"></div>
+  <noscript>כדי להשתמש ב-Poker Night יש להפעיל JavaScript.</noscript>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
